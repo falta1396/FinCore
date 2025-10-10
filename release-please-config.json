@@ -3,10 +3,23 @@
     "include-v-in-tag": true,
     "tag-separator": "@",
     "separate-pull-requests": true,
-    "packages": {
-        "hello-world":{
-            "path": "hello-world",
-            "release-type": "node"
+     "branches": [
+    {
+      "name": "main",
+      "packages": {
+        "hello-world": {
+          "release-type": "node"
         }
+      }
+    },
+    {
+      "name": "develop",
+      "packages": {
+        "hello-world": {
+          "release-type": "node",
+          "pre-release": "rc"
+        }
+      }
     }
+    ]
 }
