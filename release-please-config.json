@@ -1,25 +1,20 @@
 {
-    "include-component-in-tag": true,
-    "include-v-in-tag": true,
-    "tag-separator": "@",
-    "separate-pull-requests": true,
-     "branches": [
+  "include-component-in-tag": true,
+  "include-v-in-tag": true,
+  "tag-separator": "@",
+  "separate-pull-requests": true,
+  "packages": {
+    "hello-world": {
+      "release-type": "node"
+    }
+  },
+  "branches": [
     {
-      "name": "main",
-      "packages": {
-        "hello-world": {
-          "release-type": "node"
-        }
-      }
+      "name": "main"
     },
     {
       "name": "develop",
-      "packages": {
-        "hello-world": {
-          "release-type": "node",
-          "pre-release": "rc"
-        }
-      }
+      "pre-release": "rc"
     }
-    ]
+  ]
 }
