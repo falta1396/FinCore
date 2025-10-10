@@ -37,4 +37,3 @@ jobs:
       - name: Upload release artifact
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh release upload ${{ needs.release-please.outputs.hello-world--tag_name }} hello-world-build.zip
