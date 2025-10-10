@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.3.0](https://github.com/falta1396/AI-trading/compare/hello-world@v0.2.4...hello-world@v0.3.0) (2025-10-10)
+
+
+### Features
+
+* 2 ([0f8d8cf](https://github.com/falta1396/AI-trading/commit/0f8d8cf5181dcc36b01e8563edb0856b5787a077))
+* dev ([84c7b47](https://github.com/falta1396/AI-trading/commit/84c7b47daa95dce7a43bf72772a6f6abec7f6031))
+* g ([b7c7cb5](https://github.com/falta1396/AI-trading/commit/b7c7cb5a397f062f3e775c5529699b336a13d8b5))
+* work ([ef436b8](https://github.com/falta1396/AI-trading/commit/ef436b87c02680cfab48dbf98047526e24afd9ba))
+
 ## [0.2.4](https://github.com/falta1396/AI-trading/compare/hello-world@v0.2.3...hello-world@v0.2.4) (2025-10-10)
 
 
