@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: account-service
+
+server:
+  port: 8081
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health, info
+
+info:
+  application:
+    name: FinCore Account Service
+    version: 1.0.0
+
+logging:
+  level:
+    root: INFO
+    com.fincore.account: DEBUG
